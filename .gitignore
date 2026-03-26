@@ -1,0 +1,5 @@
+brca_data.RData
+GDCdata/
+*.gz
+*.bam
+*.RData
